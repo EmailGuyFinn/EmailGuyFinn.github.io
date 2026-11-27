@@ -1,0 +1,53 @@
+body {
+    display: flex; align-items: center; justify-content: center;
+    min-height: 100vh; margin: 0; overflow: hidden;
+    background: black; color: black;
+    font: large "Source Code Pro", monospace; text-align: center;
+}
+
+pre {
+    position: fixed; inset: 0; z-index: 0;
+    display: grid; place-items: center;
+    margin: 0; overflow: hidden; color: white;
+}
+
+.profile {
+    position: relative; z-index: 1;
+    display: flex; flex-direction: column; align-items: center; gap: 16px;
+}
+
+.content-box {
+    position: relative; z-index: 1;
+    padding: 5%; border-radius: 25px;
+    background: white; box-shadow: 6px 6px rgb(114, 114, 114);
+}
+
+img {
+    border: 5px solid white; border-radius: 50%;
+    box-shadow: 4px 4px rgb(114, 114, 114);
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.element {
+    position: fixed; color: white; font-size: 100px;
+    animation: spin 1s cubic-bezier(.68,-.55,.27,1.55) infinite alternate both;
+}
+
+.credits {
+    position: fixed; bottom: 12px; left: 50%; z-index: 2;
+    transform: translateX(-50%); font-size: 14px;
+}
+
+.credits summary {
+    cursor: pointer; padding: 6px 12px;
+    border: 1px solid white; border-radius: 10px;
+    background: black; color: white;
+}
+
+.credits-content {
+    position: absolute; bottom: 100%; left: 0;
+    width: min(260px, calc(100vw - 32px)); margin-bottom: 8px; padding: 12px;
+    border: 2px solid rgb(114, 114, 114); border-radius: 12px;
+    background: white; box-shadow: 4px 4px rgb(114, 114, 114);
+}
