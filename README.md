@@ -1,4 +1,4 @@
-# Website-Template
+# EmailGuyFinn
 ## Description
 Hello there, it seems you have found my website's GitHub page! Go look at it; it's pretty cool😎!(jk)
 ### Credit
