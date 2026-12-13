@@ -1,99 +1,82 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Finn's Website</title>
-    <link rel="stylesheet" href="./style.css">
-    <link rel="icon" type="image/x-icon" href="./EmailGuyFinn.png">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <title>EGF | Overview</title>
+    <link rel="stylesheet" href="./css/emailguyfinn.css">
+    <!-- <link rel="icon" href="./images/favicon.ico" type="image/x-icon"> -->
+
 </head>
 <body>
-    <pre>
-         '                  +                                                                                           
-                                                      *      .                           '         o                    
-                '                                                                                          '            
-                                                                                                                        
-                                      .                                            .  |                        o        
-                                                             '                      - o -                               
-                                 .                 +                     .            |                          .      
-                                      .                                          ~~+                                    
-                                              '                   '       .'                                            
-                                        '                                                                               
-                                     +   .                             *                                                
-            _..                                                                                                    '    
-          '`-. `.                                                                                                       
-              \  \                                                                                                      
-              |  | +                                                                                                    
-              /  /            *                                                                                  ' *    
-      '   _.-`_.`              '                .                                                                  +    
-           '''                                                                     .                                    
-                          '                                                     +                                       
-                                  .                                                                                     
-                                  .                           |                                                         
-                                                             -o-                                                        
-                '                                             |                                                         
-                                                                                      o                                 
-                  +                                                                                                     
-                                                                                                                        
-                                                o                                +                                      
-           o                                                                        o                                   
-                                    _|_       |                      _|_             +                                  
- .                o                  |      --o--                     |                                                 
-    +                                         |                                                                         
-                         *              o                                                                               
-                                                                                                   *             .      
-    .                         ':.                                                                                       
-                     +          '::._                             +                                '                    
-                                  '._)                                                                                  
-                *                                                                             '                         
-                                                       .                                         .          '   o       
-                                                                                                                        
-   +                                                                      .                                             
-                                                            o                            +               .              
-                                                         +         .o                  .                                
-                                                                                                                     .  
-              o                  '                                                                                      
-                                                                                                                        
-                                                                                                                        
-       .                                                                                                                
-                     \                           '                                                      *               
-                      \                                                                                                 
-                       *     .                                                                                          
-    </pre>
-    <div class="profile">
-        <img src="./EmailGuyFinn.png" alt="PFP" height="200" width="200">
-        <div class="content-box">
-            <h1>Welcome!</h1>
-            <sub>To Email Guy Finn's or just Finn's Website!</sub>
-            <hr>
-            <main>
-                <h2>Bio</h2>
-                <p>Hello there, I'm Finn I do things! For example... Email? Ok, bye. Hope you're well!</p>
-            </main>
-            <hr>
-            <nav>
-                <h2>Profile Links</h2>
-                <a href="https://discord.com/users/1509453231778955384" target=_blank>Discord</a> |
-                <a href="https://github.com/EmailGuyFinn" target=_blank><b>Github</b></a> |
-                <a href="https://www.pinterest.com/EmailGuyFinn/_profile/" target=_blank>Pintrest</a> |
-                <a href="https://steamcommunity.com/id/EmailGuyFinn/" target=_blank>Steam</a><br>
-                <a href="mailto:MurphyFinn7094@gmail.com">Email Me!</a>
-            </nav>
-            <hr>
-            <a href="https://docs.google.com/spreadsheets/d/1fKl971EXUK9QjRf-cBSCeZez-ek3Ob9yC60m5CsuhQc/edit?usp=sharing">See project spreadsheet</a>
-        </div>
-    </div>
-    <details class="credits">
-        <summary>Credits</summary>
-        <div class="credits-content">
-            <p>© 2026 Finn Murphy. All rights reserved.</p>
-            <p>Font: <a href="https://fonts.google.com/specimen/Source+Code+Pro">Source Code Pro</a>.</p>
-            <p>PFP 3D Model: "<a href="https://skfb.ly/oqBVQ">Computer IBM 5100</a>" by Danny Kuzmishchev is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution</a>.</p>
-        </div>
-    </details>
+    <header>
+        <h1>EmailGuyFinn</h1>
+        <nav>
+            <svg-icon name="book-carbon" aria-hidden="true"></svg-icon><b>Overview</b>
+            <svg-icon name="project-carbon" aria-hidden="true"></svg-icon><a href="./pages/projects.html">Projects</a> { <span id="project-number" class="project-number">?</span> }
+            <svg-icon name="tool-carbon" aria-hidden="true"></svg-icon><a href="./pages/tools.html">Tools</a>
+            <svg-icon name="profile-carbon" aria-hidden="true"></svg-icon><a href="./pages/social-profiles.html">Social Profiles</a>
+            <svg-icon name="art-carbon" aria-hidden="true"></svg-icon><a href="./pages/art.html">Art</a> { <span id="art-number" class="art-number">?</span> }
+        </nav>
+    </header>
+    <script type="module">
+        import svgIcon from "./js/svg-icon (1).js";
+
+        svgIcon({
+            defaultSize: 32,
+            path: "./images/"
+        });
+    </script>
+    <main>
+        <section class="profile">
+            <img src="./images/emailguyfinn.png" alt="EmailGuyFinn" class="logo" width="400" height="400">
+            <h2>EmailGuyFinn</h2>
+            <p>Finn Murphy • He/Him</p>
+            <p>Hello, I'm Finn! I'm a storyteller that one day hope to be a web/ app developer! Hope you're well!</p>
+            <p>Top social links:</p>
+            <ul>
+                <li><a href="https://github.com/EmailGuyFinn" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://www.pinterest.com/EmailGuyFinn/_profile/" target="_blank" rel="noopener noreferrer">Pinterest</a></li>
+                <li><a href="./pages/social-profiles.html">More</a></li>
+            </ul>
+        </section>
+        <section class="md">
+            <h2>Hello there! 👋</h2>
+            <p>I'm a young student from the United States. I love to create and share my creations with the world! I also love to learn new things, and I'm always looking for new ways to improve myself and my skills.</p>
+        </section>
+        <section class="pinned-projects">
+            <h2>Pinned Projects</h2>
+            <p>Here are some of my pinned projects:</p>
+            <card-list id="pinned-projects">
+                <card-list-item><span data-field="emoji">👋</span><span data-field="title">Title</span><span data-field="description">Description</span><button data-action="view-page">View Page</button></card-list-item>
+            </card-list>
+        </section>
+        <section class="pinned-art">
+            <h2>Pinned Art</h2>
+            <p>Here are some of my pinned art pieces:</p>
+            <card-list id="pinned-art">
+                <card-list-item><span data-field="title">Title</span><img data-field="image" src="" alt="Art Image"><button data-action="see-art">See Art</button></card-list-item>
+            </card-list>
+        </section>
+        <section class="guestbook">
+            <h2>Guestbook</h2>
+            <p>Leave a message in my guestbook!</p>
+            <form id="guestbook-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" maxlength="100" required>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" maxlength="2000" required></textarea>
+                <button type="submit">Submit</button>
+            </form>
+            <p id="guestbook-status" role="status" aria-live="polite"></p>
+            <div id="guestbook-messages" aria-live="polite">Loading messages...</div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 EmailGuyFinn. All rights reserved.</p>
+    </footer>
+    <script src="./js/database.js"></script>
+    <script src="./js/cards.js"></script>
+    <script src="./js/guestbook.js"></script>
 </body>
 </html>

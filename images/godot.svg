@@ -1,0 +1,9 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <path fill="var(--color2, #fff)" d="M0 0h512v512H0" />
+    <g id="a">
+        <path fill="var(--color12, #478cbf)" d="M168 221a38 37 0 1 1-1 0M257 300a12 11 0 0 1-13-11v-35a12 11 0 0 1 13-11V108q-12 0-21 2-9-20-19-37-28 6-52 17 0 24 3 42-17 10-36 27-16-11-34-20-21 23-34 45 13 21 24 34v130c1 64 86 87 169 87" />
+        <circle fill="var(--color11, #414042)" cx="171" cy="261" r="25" />
+        <path stroke-width="13" stroke="var(--color2, #fff)" stroke-linejoin="round" fill="none" d="M87 326l63 6 2 33 66 5 5-32h35" />
+    </g>
+    <use transform="scale(-1 1)" href="#a" x="-512" />
+</svg>

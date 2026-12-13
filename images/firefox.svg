@@ -1,0 +1,22 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <path fill="var(--color2, #fff)" d="M0 0h512v512H0" />
+    <linearGradient id="a" x1="0.7" x2="0.3" y2="0.8">
+        <stop offset="0.3" stop-color="var(--color6, #fd5)" />
+        <stop offset="0.6" stop-color="var(--color10, #f85)" />
+        <stop offset="1" stop-color="var(--color9, #d06)" />
+    </linearGradient>
+    <radialGradient id="b" cx="0.4" cy="0.7">
+        <stop offset="0.4" stop-color="var(--color8, #74d)" />
+        <stop offset="1" stop-color="var(--color7, #a2d)" />
+    </radialGradient>
+    <linearGradient id="c" x1="0.8" x2="0.4" y1="0.2" y2="0.8">
+        <stop offset="0.2" stop-color="var(--color6, #fd5)" />
+        <stop offset="1" stop-color="var(--color5, #f33)" />
+    </linearGradient>
+    <g fill="url(#a)" transform="scale(4)">
+        <path d="M64 53c0 0-8-26 16-39 6 12 23 28 26 37 0-6-5-15-5-15a51 48 0 1 1-87 32c0 0 24-33 33-35-2 7 1 16 1 16" />
+        <circle fill="url(#b)" cx="64" cy="67" r="26" />
+        <path d="M21 45 64 57c-6 11-16 3-23 14a22 22 0 1 0 34-20c0 0 33 3 17 42H28M64 118h1" />
+        <path fill="url(#c)" d="M35 43c16 0 12 7 29 14-18 6-23-9-38 0 5 9 12 8 12 8 1 43 72 29 67-17a50 46.6 47 0 1-88 33c-9-18-1-40 16-51" />
+    </g>
+</svg>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EGF | Projects</title>
+    <link rel="stylesheet" href="../css/emailguyfinn.css">
+    <!-- <link rel="icon" href="./images/favicon.ico" type="image/x-icon"> -->
+</head>
+<body>
+    <header>
+        <h1>EmailGuyFinn</h1>
+        <nav>
+            <svg-icon name="book-carbon" aria-hidden="true"></svg-icon><a href="../index.html">Overview</a>
+            <svg-icon name="project-carbon" aria-hidden="true"></svg-icon><b>Projects</b> { <span id="project-number" class="project-number">?</span> }
+            <svg-icon name="tool-carbon" aria-hidden="true"></svg-icon><a href="./tools.html">Tools</a>
+            <svg-icon name="profile-carbon" aria-hidden="true"></svg-icon><a href="./social-profiles.html">Social Profiles</a>
+            <svg-icon name="art-carbon" aria-hidden="true"></svg-icon><a href="./art.html">Art</a> { <span id="art-number" class="art-number">?</span> }
+        </nav>
+    </header>
+    <script type="module">
+        import svgIcon from "../js/svg-icon (1).js";
+
+        svgIcon({
+            defaultSize: 32,
+            path: "../images/"
+        });
+    </script>
+    <main>
+        <section class="projects">
+            <h2>Projects</h2>
+            <p>Here are some of my projects:<br> You can filter them by clicking on the tags below.</p>
+            <filter-buttons>
+                <button id="filter-All" class="filter-button">All</button>
+                <button id="filter-Finished" class="filter-button">Finished</button>
+                <button id="filter-In-Progress" class="filter-button">In Progress</button>
+                <button id="filter-Not-Started" class="filter-button">Not Started</button>
+                <button id="filter-Concept" class="filter-button">Concept</button>
+            </filter-buttons>
+            <card-list id="projects">
+                <card-list-item><span data-field="emoji">👋</span><span data-field="title">Title</span><span data-field="status">Status</span><span data-field="short-description">Description</span><button data-action="view-page">View Page</button></card-list-item>
+            </card-list>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 EmailGuyFinn. All rights reserved.</p>
+    </footer>
+    <script src="../js/database.js"></script>
+    <script src="../js/cards.js"></script>
+    <script src="../js/filters.js"></script>
+</body>
+</html>

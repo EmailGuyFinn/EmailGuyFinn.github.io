@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EGF | Project</title>
+    <link rel="stylesheet" href="../css/emailguyfinn.css">
+    <!-- <link rel="icon" href="./images/favicon.ico" type="image/x-icon"> -->
+</head>
+<body>
+    <header>
+        <h1>EmailGuyFinn</h1>
+        <nav>
+            <svg-icon name="book-carbon" aria-hidden="true"></svg-icon><a href="../index.html">Overview</a>
+            <svg-icon name="project-carbon" aria-hidden="true"></svg-icon><a href="./projects.html">Projects</a> { <span id="project-number" class="project-number">?</span> }
+            <svg-icon name="tool-carbon" aria-hidden="true"></svg-icon><a href="./tools.html">Tools</a>
+            <svg-icon name="profile-carbon" aria-hidden="true"></svg-icon><a href="./social-profiles.html">Social Profiles</a>
+            <svg-icon name="art-carbon" aria-hidden="true"></svg-icon><a href="./art.html">Art</a> { <span id="art-number" class="art-number">?</span> }
+        </nav>
+    </header>
+    <script type="module">
+        import svgIcon from "../js/svg-icon (1).js";
+
+        svgIcon({
+            defaultSize: 32,
+            path: "../images/"
+        });
+    </script>
+    <main data-page="project">
+        <h2><span data-field="emoji">👋</span><span data-field="title">Title</span></h2>
+        <p><span data-field="status">Status</span> • Last updated: <span data-field="date">Date</span>
+        <br><span data-field="short-description">Short Description</span></p>
+        <h3>Description</h3>
+        <p data-field="description">Description</p>
+        <section id="project-links">
+            <h3>Links</h3>
+            <ul id="project-references"></ul>
+        </section>
+        <section id="project-images-section" class="art">
+            <h2>Images:</h2>
+            <card-list id="project-images">
+                <card-list-item><img data-field="image" src="" alt=""></card-list-item>
+            </card-list>
+        </section>
+    </main>
+    <script src="../js/database.js"></script>
+    <script src="../js/cards.js"></script>
+</body>
+</html>

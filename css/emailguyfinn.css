@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "Monaspace Krypton";
+  src: url("../font/Monaspace Krypton Var.woff") format("woff");
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+body {
+  font-family: "Monaspace Krypton", monospace;
+}

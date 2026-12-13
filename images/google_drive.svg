@@ -1,0 +1,9 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <path fill="var(--color2, #fff)" d="M0 0h512v512H0" />
+    <path fill="var(--color18, #4285f4)" d="M126 417q9 5 19 5h222q9 0 19-5V313H99" />
+    <path fill="var(--color17, #188038)" d="M196 87q9-5 20-5h80q12 0 20 5v104h-68" />
+    <path fill="var(--color16, #34a853)" d="M66 313q0-10 5-19l110-191q6-11 15-16l60 104-72 125" />
+    <path fill="var(--color15, #fbbc04)" d="M316 87q10 6 15 16l107 186q8 12 8 24l-118 3-72-125" />
+    <path fill="var(--color14, #1967d2)" d="M185.714 313H66q0 8 3 15l40 70q7 13 17 19" />
+    <path fill="var(--color13, #ea4335)" d="M386 417q9-5 16-17l38-66q6-10 6-21H326.3" />
+</svg>

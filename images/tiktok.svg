@@ -1,0 +1,5 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <path fill="var(--color0, #fff)" d="M0 0h512v512H0" />
+    <use fill="var(--color9, #f05)" href="#t" x="18" y="15" />
+    <path id="t" fill="var(--color8, #0ee)" d="M219 265a54 54 0 1 0 37 51V64h64a88 88 0 0 0 88 88v63a150 150 0 0 1-88-28v128a117 117 0 1 1-101-115" />
+</svg>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EGF | Tools</title>
+    <link rel="stylesheet" href="../css/emailguyfinn.css">
+    <!-- <link rel="icon" href="./images/favicon.ico" type="image/x-icon"> -->
+</head>
+<body>
+    <header>
+        <h1>EmailGuyFinn</h1>
+        <nav>
+            <svg-icon name="book-carbon" aria-hidden="true"></svg-icon><a href="../index.html">Overview</a>
+            <svg-icon name="project-carbon" aria-hidden="true"></svg-icon><a href="./projects.html">Projects</a> { <span id="project-number" class="project-number">?</span> }
+            <svg-icon name="tool-carbon" aria-hidden="true"></svg-icon><b>Tools</b>
+            <svg-icon name="profile-carbon" aria-hidden="true"></svg-icon><a href="./social-profiles.html">Social Profiles</a>
+            <svg-icon name="art-carbon" aria-hidden="true"></svg-icon><a href="./art.html">Art</a> { <span id="art-number" class="art-number">?</span> }
+        </nav>
+    </header>
+    <script type="module">
+        import svgIcon from "../js/svg-icon (1).js";
+
+        svgIcon({
+            defaultSize: 32,
+            path: "../images/"
+        });
+    </script>
+    <main>
+        <section class="tools">
+            <h2>Tools</h2>
+            <p>Here are all the tools I use on my projects:</p>
+            <card-list id="tools">
+                <card-list-item><img data-field="icon" alt="Tool Icon"><span data-field="name">Name</span><span data-field="description">Description</span><button data-action="go-to">go to</button></card-list-item>
+            </card-list>
+        </section>
+    </main>
+    <script type="module">
+        import svgIcon from "../js/svg-icon (3).js";
+
+        svgIcon({
+            defaultSize: 32,
+            path: "../images/"
+        });
+    </script>
+    <script src="../js/database.js"></script>
+    <script src="../js/cards.js"></script>
+</body>
+</html>
